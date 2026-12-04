@@ -53,7 +53,7 @@ It includes:
 
 ## Dashboard Preview
 
-![Retail Sales Dashboard](Dashboard.png)
+[![Retail Sales Dashboard](Dashboard.png)](https://github.com/sana-jakhar/Data_Analytics_Practice_Projects/blob/main/Excel/Retail%20Sales%20Analysis/Dashboard.png)
 
 ## Workbook Structure
 

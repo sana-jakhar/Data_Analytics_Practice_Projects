@@ -17,18 +17,17 @@ This project focuses on analysing e-commerce transaction data using MySQL to und
 - SQL Queries
 - Data Exploration
 - Aggregate Functions
-- Joins
 - GROUP BY and ORDER BY
 - Subqueries
 - CASE Statements
 - Common Table Expressions (CTEs)
 - Window Functions
-- Date and Time Analysis
+- Data Analysis
 
 ## Dataset Overview
 The project uses one e-commerce sales dataset:
 
-- **E-commerce Sales Dataset:** Contains transaction details, customer information, product categories, sales amounts, quantities, profit, and other sales-related attributes.
+- **E-commerce_Sales_Dataset.csv:** Contains 1,997 transaction records and 20 columns, including transaction details, customer information, product categories, sales amounts, quantities, profit, and customer-related attributes.
 
 ## Analysis Performed
 - Overall sales KPIs, including total transactions, customers, units sold, revenue, and profit.
@@ -43,7 +42,7 @@ The project uses one e-commerce sales dataset:
 - Sales performance by time of day.
 - Month-over-month revenue growth analysis.
 - Identification of the top-performing category each month.
-- Customer revenue ranking.
+- Customer revenue ranking using window functions.
 
 ## Key Insights
 The SQL queries explore sales performance, customer purchasing behaviour, revenue contribution, and product category profitability. The analysis helps understand customer segments, identify top-performing categories, and examine business performance over time.

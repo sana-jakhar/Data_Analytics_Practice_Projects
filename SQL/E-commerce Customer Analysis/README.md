@@ -27,7 +27,7 @@ This project focuses on analysing e-commerce transaction data using MySQL to und
 ## Dataset Overview
 The project uses one e-commerce sales dataset:
 
-- **E-commerce_Sales_Dataset.csv:** Contains 1,997 transaction records and 20 columns, including transaction details, customer information, product categories, sales amounts, quantities, profit, and customer-related attributes.
+- **E-commerce_Customer_Analysis_Dataset.csv:** Contains 1,997 transaction records and 20 columns, including transaction details, customer information, product categories, sales amounts, quantities, profit, and customer-related attributes.
 
 ## Analysis Performed
 - Overall sales KPIs, including total transactions, customers, units sold, revenue, and profit.

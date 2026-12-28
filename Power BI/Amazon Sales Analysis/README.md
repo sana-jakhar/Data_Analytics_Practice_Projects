@@ -44,7 +44,7 @@ The project uses one Amazon sales dataset:
 The dashboard helps monitor overall sales performance, track product movement, and understand customer engagement through product reviews. It also highlights sales trends across different time periods and identifies top-performing products and categories.
 
 ## Dashboard Preview
-![Amazon Sales Analysis Dashboard](Dashboard.png)
+![Amazon Sales Analysis Dashboard](03_Dashboard.png)
 
 ## Learning Reference
 This project was completed as a hands-on Power BI practice exercise using a tutorial-based dataset, with additional focus on creating KPI measures and developing visualisations to analyse Amazon sales performance.

@@ -25,7 +25,7 @@ This project focuses on analysing Amazon sales data using Power BI to monitor sa
 - Text/Heat Map Visualisation
 
 ## Dataset Overview
-The project uses one Amazon sales dataset:
+The project uses one Amazon sales dataset:https://github.com/sana-jakhar/Data_Analytics_Practice_Projects/blob/main/Power%20BI/Amazon%20Sales%20Analysis/03_Dashboard.png
 
 - **03_Amazon_Sales_Analysis_Dataset.xlsx:** Contains 89,082 records and 6 columns, including product category, product description, price, number of reviews, shipment information, and order date.
 

@@ -27,7 +27,7 @@ This project focuses on analysing Amazon sales data using Power BI to monitor sa
 ## Dataset Overview
 The project uses one Amazon sales dataset:
 
-- **Amazon_Sales_Analysis_Dataset.xlsx:** Contains 89,082 records and 6 columns, including product category, product description, price, number of reviews, shipment information, and order date.
+- **03_Amazon_Sales_Analysis_Dataset.xlsx:** Contains 89,082 records and 6 columns, including product category, product description, price, number of reviews, shipment information, and order date.
 
 ## Analysis Performed
 - Year-to-Date (YTD) sales analysis.

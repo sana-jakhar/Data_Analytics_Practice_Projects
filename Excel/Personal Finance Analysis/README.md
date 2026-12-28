@@ -56,7 +56,7 @@ It includes:
 
 ## Dashboard Preview
 
-![Personal Finance Dashboard](Dashboard.png)
+![Personal Finance Dashboard](02_Dashboard.png)
 
 ## Workbook Structure
 

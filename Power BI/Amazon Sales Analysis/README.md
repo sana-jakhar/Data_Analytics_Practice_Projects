@@ -27,7 +27,7 @@ This project focuses on analysing Amazon sales data using Power BI to monitor sa
 ## Dataset Overview
 The project uses one Amazon sales dataset:
 
-- **01_Amazon_Sales_Analysis_Dataset.xlsx:** Contains 89,082 records and 6 columns, including product category, product description, price, number of reviews, shipment information, and order date.
+- **01_Dataset.xlsx:** Contains 89,082 records and 6 columns, including product category, product description, price, number of reviews, shipment information, and order date.
 
 ## Analysis Performed
 - Year-to-Date (YTD) sales analysis.
@@ -44,7 +44,7 @@ The project uses one Amazon sales dataset:
 The dashboard helps monitor overall sales performance, track product movement, and understand customer engagement through product reviews. It also highlights sales trends across different time periods and identifies top-performing products and categories.
 
 ## Dashboard Preview
-![Amazon Sales Analysis Dashboard](03_Dashboard.png)
+![Amazon Sales Analysis Dashboard](03_Dashboard_Screenshot.png)
 
 ## Learning Reference
 This project was completed as a hands-on Power BI practice exercise using a tutorial-based dataset, with additional focus on creating KPI measures and developing visualisations to analyse Amazon sales performance.

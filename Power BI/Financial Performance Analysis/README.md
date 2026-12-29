@@ -50,7 +50,7 @@ The project uses one Excel workbook containing four sheets:
 The dashboard provides an overview of revenue, expenses, and profitability while highlighting business growth trends. It helps explore financial performance across different products, regions, and time periods through interactive visualisations.
 
 ## Dashboard Preview
-![Financial Performance Analysis Dashboard](03_Dashboard.png)
+![Financial Performance Analysis Dashboard](03_Dashboard_Screenshot.png)
 
 ## Learning Reference
 This project was completed as a hands-on Power BI practice exercise using a tutorial-based dataset, with additional focus on creating DAX measures, developing interactive visualisations, and analysing financial performance through a dashboard.
